@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Horizon • Collab Test Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            color: #e0e0ff;
+            font-family: 'Inter', system-ui, sans-serif;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 5rem 8% 4rem;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(20, 20, 60, 0.4), transparent);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3.5rem, 8vw, 7rem);
+            background: linear-gradient(90deg, #a78bfa, #7dd3fc, #a3e635);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .tagline {
+            font-size: 1.4rem;
+            max-width: 580px;
+            margin: 0 auto 2.5rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.2rem;
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: white;
+            background: linear-gradient(45deg, #7c3aed, #3b82f6);
+            border: none;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(124, 58, 237, 0.35);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(124, 58, 237, 0.5);
+        }
+
+        main {
+            padding: 0 8% 6rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2.5rem;
+            margin: 4rem 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 2.2rem;
+            transition: all 0.35s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(167, 139, 250, 0.4);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .card h3 {
+            color: #c4b5fd;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            opacity: 0.85;
+            font-size: 1.05rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: #a0a0c0;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 4rem 5% 3rem;
+            }
+
+            h1 {
+                font-size: 3.8rem;
+            }
+
+            .tagline {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Neon Horizon</h1>
+        <p class="tagline">A beautiful place where ideas meet modern aesthetics</p>
+        <a href="#" class="btn">Explore the Experience →</a>
+    </header>
+
+    <main>
+        <div class="grid">
+            <div class="card">
+                <h3>Fluid Animations</h3>
+                <p>Subtle micro-interactions and smooth transitions that feel alive without being distracting.</p>
+            </div>
+
+            <div class="card">
+                <h3>Glassmorphism UI</h3>
+                <p>Frosted glass effect cards with vibrant gradient borders — perfect for dark mode lovers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Responsive Design</h3>
+                <p>Looks clean and professional on phones, tablets, laptops, and 4K monitors alike.</p>
+            </div>
+
+            <div class="card">
+                <h3>Easy to Customize</h3>
+                <p>Change colors, fonts, spacing and content — perfect Git collaboration playground.</p>
+            </div>
+
+            <div class="card">
+                <h3>Modern Typography</h3>
+                <p>Playfair Display for headings + clean Inter for body text = great reading experience.</p>
+            </div>
+
+            <div class="card">
+                <h3>Gradient Magic</h3>
+                <p>Subtle yet powerful gradients that give depth and personality to the page.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Git collaboration test page • Feel free to change anything • 2025–2026</p>
+    </footer>
+
+</body>
+
+</html>
